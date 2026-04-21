@@ -131,14 +131,6 @@
   .sc-type.rest{color:var(--text3);}
   .sc-detail{font-size:10px;color:var(--text3);line-height:1.3;}
 
-  /* Meal plan */
-  .meal-day{background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px;margin-bottom:8px;}
-  .meal-day-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}
-  .meal-day-name{font-weight:600;font-size:13px;}
-  .meal-row{display:flex;gap:10px;flex-wrap:wrap;}
-  .meal-slot{flex:1;min-width:120px;background:var(--bg4);border-radius:6px;padding:8px 10px;font-size:12px;}
-  .meal-slot-label{color:var(--text3);font-size:10px;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:2px;}
-
   /* Weight */
   .weight-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);}
   .weight-row:last-child{border-bottom:none;}
@@ -193,68 +185,6 @@
   .feed-content{flex:1;}
   .feed-text{font-size:13px;color:var(--text);}
   .feed-time{font-size:11px;color:var(--text3);margin-top:2px;}
-
-  /* Recipe modal extras */
-  .recipe-modal { max-width: 580px; }
-  .recipe-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
-  .recipe-emoji { font-size: 40px; width: 64px; height: 64px; background: var(--bg3); border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .recipe-title { font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2; margin-bottom: 4px; }
-  .recipe-meta-row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
-  .recipe-meta-item { font-size: 12px; color: var(--text2); display: flex; align-items: center; gap: 4px; }
-  .recipe-meta-item strong { color: var(--text); }
-  .recipe-section-title { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text3); margin: 16px 0 10px; }
-  .ingredient-list { list-style: none; }
-  .ingredient-list li { display: flex; align-items: baseline; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
-  .ingredient-list li:last-child { border-bottom: none; }
-  .ing-amount { color: var(--you); font-weight: 500; width: 100px; flex-shrink: 0; font-size: 12px; }
-  .ing-her { color: var(--her); font-size: 11px; margin-left: auto; flex-shrink: 0; }
-  .step-list { list-style: none; counter-reset: steps; }
-  .step-list li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px; line-height: 1.6; counter-increment: steps; }
-  .step-list li:last-child { border-bottom: none; }
-  .step-num { width: 24px; height: 24px; border-radius: 50%; background: var(--bg4); border: 1px solid var(--border2); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: var(--text2); flex-shrink: 0; margin-top: 1px; }
-  .prep-tip { background: var(--amber-bg); border-left: 3px solid var(--amber); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 10px 14px; font-size: 12px; color: var(--text); margin-top: 16px; }
-  .meal-slot { cursor: pointer; transition: border-color 0.15s, background 0.15s; border: 1px solid transparent; }
-  .meal-slot:hover { border-color: var(--border2); background: var(--bg3); }
-  .recipe-btn { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text3); margin-top: 6px; display: flex; align-items: center; gap: 4px; }
-  .cal-badges { display: flex; gap: 8px; margin-top: 8px; }
-
-  /* Copy toast */
-  .copy-toast { position:fixed; bottom:28px; left:50%; transform:translateX(-50%) translateY(20px); background:var(--her); color:#0f0f0f; font-size:13px; font-weight:600; padding:10px 20px; border-radius:999px; opacity:0; transition:all 0.25s; pointer-events:none; z-index:300; white-space:nowrap; }
-  .copy-toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
-
-  /* Recipe library page */
-  .recipe-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
-  .recipe-card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; cursor: pointer; transition: border-color 0.15s; position: relative; }
-  .recipe-card:hover { border-color: var(--border2); }
-  .recipe-card.favourited { border-color: rgba(245,166,35,0.4); }
-  .recipe-card-top { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
-  .recipe-card-emoji { font-size: 28px; width: 48px; height: 48px; background: var(--bg3); border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .recipe-card-name { font-size: 14px; font-weight: 500; line-height: 1.3; flex: 1; }
-  .recipe-card-meta { font-size: 11px; color: var(--text3); margin-top: 3px; }
-  .recipe-card-actions { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
-  .fav-btn { background: none; border: none; cursor: pointer; font-size: 16px; padding: 2px 4px; transition: transform 0.15s; }
-  .fav-btn:hover { transform: scale(1.2); }
-  .star-rating { display: flex; gap: 2px; }
-  .star { font-size: 14px; cursor: pointer; color: var(--text3); transition: color 0.1s; }
-  .star.filled { color: var(--amber); }
-  .star:hover { color: var(--amber); }
-  .recipe-tag { font-size: 10px; padding: 2px 8px; border-radius: 20px; background: var(--bg3); color: var(--text3); font-weight: 500; }
-  .recipe-tag.custom { background: var(--you-bg); color: var(--you); }
-  .recipe-filter-row { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
-
-  /* Meal slot actions */
-  .meal-slot-actions { display: flex; gap: 4px; margin-top: 6px; }
-  .meal-action-btn { font-size: 11px; padding: 3px 8px; border-radius: 20px; border: 1px solid var(--border2); background: var(--bg4); color: var(--text2); cursor: pointer; font-family: 'DM Sans', sans-serif; transition: all 0.12s; }
-  .meal-action-btn:hover { background: var(--bg3); color: var(--text); }
-  .meal-action-btn.fav { color: var(--amber); border-color: rgba(245,166,35,0.3); }
-  .meal-day-actions { display: flex; gap: 6px; align-items: center; }
-
-  /* Swap modal */
-  .swap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-height: 380px; overflow-y: auto; }
-  .swap-item { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 12px; cursor: pointer; transition: all 0.12s; }
-  .swap-item:hover { border-color: var(--you); background: var(--you-bg); }
-  .swap-item-name { font-size: 13px; font-weight: 500; }
-  .swap-item-cal { font-size: 11px; color: var(--text3); margin-top: 2px; }
 
   /* Calorie counter */
   .cal-date-nav { display:flex; align-items:center; gap:12px; margin-bottom:20px; }
@@ -392,28 +322,6 @@
   .warmup-item:last-of-type { border-bottom: none; }
   .kb-header-note { background: var(--amber-bg); border-left: 3px solid var(--amber); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 10px 14px; font-size: 12px; color: var(--text); margin-bottom: 16px; }
 
-  /* Grocery list */
-  .grocery-category { margin-bottom: 24px; }
-  .grocery-cat-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-  .grocery-cat-icon { font-size: 18px; }
-  .grocery-cat-name { font-size: 13px; font-weight: 600; color: var(--text); }
-  .grocery-cat-count { font-size: 11px; color: var(--text3); margin-left: auto; }
-  .grocery-item { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-radius: var(--radius-sm); margin-bottom: 4px; background: var(--bg3); border: 1px solid var(--border); transition: all 0.15s; cursor: pointer; user-select: none; }
-  .grocery-item:hover { border-color: var(--border2); }
-  .grocery-item.checked { opacity: 0.4; }
-  .grocery-item.checked .grocery-name { text-decoration: line-through; }
-  .grocery-check { width: 18px; height: 18px; border-radius: 4px; border: 1.5px solid var(--border2); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; transition: all 0.15s; }
-  .grocery-item.checked .grocery-check { background: var(--her); border-color: var(--her); color: #0f0f0f; }
-  .grocery-name { font-size: 13px; flex: 1; }
-  .grocery-qty { font-size: 12px; color: var(--text2); flex-shrink: 0; }
-  .grocery-used-in { font-size: 10px; color: var(--text3); margin-top: 1px; }
-  .grocery-toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
-  .grocery-progress { flex: 1; min-width: 120px; }
-  .grocery-prog-label { font-size: 12px; color: var(--text2); margin-bottom: 6px; }
-  .grocery-filter-tabs { display: flex; gap: 4px; }
-  .gf-tab { padding: 6px 12px; border-radius: 20px; border: 1px solid var(--border2); background: transparent; color: var(--text2); font-size: 12px; cursor: pointer; font-family: 'DM Sans', sans-serif; transition: all 0.12s; }
-  .gf-tab.active { background: var(--bg3); color: var(--text); border-color: var(--border2); }
-
   @media(max-width:900px){
     .sidebar{width:60px;}
     .logo-text,.logo-sub,.nav-item span,.who-bar .switch-btn,.who-bar .who-name,.nav-sync span{display:none;}
@@ -483,26 +391,15 @@
     .modal{padding:20px;margin:0;max-height:calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));}
     .modal-title{font-size:20px;margin-bottom:16px;}
     .modal-footer{flex-wrap:wrap;}
-    .recipe-header{gap:12px;}
-    .recipe-emoji{font-size:32px;width:52px;height:52px;}
-    .recipe-title{font-size:20px;}
     .wd-header{gap:12px;margin-bottom:16px;}
     .wd-icon{font-size:26px;width:48px;height:48px;}
     .wd-title{font-size:20px;}
-    .swap-grid{grid-template-columns:1fr;}
-    .grocery-toolbar{gap:8px;}
-    .grocery-progress{min-width:100%;}
-    .recipe-grid{grid-template-columns:1fr;gap:10px;}
-    .meal-row{gap:6px;}
-    .meal-slot{min-width:calc(50% - 3px);}
-    .copy-toast{bottom:calc(88px + env(safe-area-inset-bottom));font-size:12px;padding:8px 16px;}
   }
 </style>
 </head>
 <body>
 
 <!-- LOGIN SCREEN -->
-<div id="copy-toast" class="copy-toast">✓ Copied! Paste into Giant app</div>
 <div id="login-screen" class="login-screen">
   <div class="login-card">
     <div class="login-logo">FitFamily</div>
@@ -542,15 +439,11 @@
         <div class="nav-section">Training</div>
         <button class="nav-item" onclick="showPage('workouts')"><span class="nav-icon">🏃</span><span>Workouts</span></button>
         <button class="nav-item" onclick="showPage('schedule')"><span class="nav-icon">📅</span><span>Schedule</span></button>
-        <div class="nav-section">Nutrition</div>
-        <button class="nav-item" onclick="showPage('meals')"><span class="nav-icon">🥗</span><span>Meal Plan</span></button>
-        <button class="nav-item" onclick="showPage('recipes')"><span class="nav-icon">📖</span><span>Recipes</span></button>
         <div class="nav-section">Progress</div>
         <button class="nav-item" onclick="showPage('weight')"><span class="nav-icon">📊</span><span>Weight</span></button>
         <button class="nav-item" onclick="showPage('calories')"><span class="nav-icon">🔥</span><span>Calories</span></button>
         <div class="nav-section">Family</div>
         <button class="nav-item" onclick="showPage('feed')"><span class="nav-icon">💬</span><span>Activity Feed</span></button>
-        <button class="nav-item" onclick="showPage('grocery')"><span class="nav-icon">🛒</span><span>Grocery List</span></button>
       </nav>
       <div class="nav-sync"><div class="sync-dot" id="app-sync-dot"></div><span id="app-sync-text">Synced</span></div>
     </aside>
@@ -678,33 +571,6 @@
         </div>
       </div>
 
-      <!-- MEALS -->
-      <div class="page" id="page-meals">
-        <div class="page-header">
-          <div class="flex justify-between items-center">
-            <div><div class="page-title">Meal Plan</div><div class="page-sub">Same food, different portions</div></div>
-            <button class="btn btn-ghost" onclick="openMealModal()">+ Add meal</button>
-          </div>
-        </div>
-        <div id="meal-plan-list"></div>
-      </div>
-
-      <!-- RECIPES -->
-      <div class="page" id="page-recipes">
-        <div class="page-header">
-          <div class="flex justify-between items-center">
-            <div><div class="page-title">Recipes</div><div class="page-sub">Built-in recipes, favourites, and your own</div></div>
-            <button class="btn btn-you" onclick="openCustomRecipeModal()">+ Add recipe</button>
-          </div>
-        </div>
-        <div class="recipe-filter-row">
-          <button class="gf-tab active" onclick="filterRecipes('all',this)">All</button>
-          <button class="gf-tab" onclick="filterRecipes('favourites',this)">⭐ Favourites</button>
-          <button class="gf-tab" onclick="filterRecipes('custom',this)">My recipes</button>
-        </div>
-        <div class="recipe-grid" id="recipe-grid"></div>
-      </div>
-
       <!-- WEIGHT -->
       <div class="page" id="page-weight">
         <div class="page-header">
@@ -815,39 +681,6 @@
         </div>
       </div>
 
-      <!-- GROCERY LIST -->
-      <div class="page" id="page-grocery">
-        <div class="page-header">
-          <div class="flex justify-between items-center">
-            <div><div class="page-title">Grocery List</div><div class="page-sub">Everything you need for the week's meal plan</div></div>
-            <div class="flex gap-8">
-              <button class="btn btn-ghost btn-sm" onclick="resetGrocery()">Need everything</button>
-              <button class="btn btn-ghost btn-sm" onclick="checkAllGrocery()">Have everything</button>
-              <button class="btn btn-her btn-sm" id="copy-kroger-btn" onclick="copyForKroger()">📋 Copy for Giant</button>
-            </div>
-          </div>
-        </div>
-        <div id="kroger-tip-bar" style="background:var(--amber-bg);border:1px solid rgba(245,166,35,0.25);border-radius:var(--radius-sm);padding:11px 16px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:12px">
-          <div style="font-size:12px;color:var(--text)">
-            💡 <strong>Faster option:</strong> The free <strong>AnyList</strong> app can push your list directly into Giant's cart — no copy-paste needed.
-            <a href="https://www.anylist.com" target="_blank" style="color:var(--amber);text-decoration:none;margin-left:4px">anylist.com →</a>
-          </div>
-          <button onclick="document.getElementById('kroger-tip-bar').style.display='none'" style="background:none;border:none;color:var(--text3);cursor:pointer;font-size:16px;padding:0 4px;flex-shrink:0">×</button>
-        </div>
-        <div class="grocery-toolbar">
-          <div class="grocery-progress">
-            <div class="grocery-prog-label" id="grocery-prog-label">0 of 0 items still needed</div>
-            <div class="progress-bar"><div class="progress-fill progress-her" id="grocery-prog-fill" style="width:0%"></div></div>
-          </div>
-          <div class="grocery-filter-tabs">
-            <button class="gf-tab active" onclick="filterGrocery('unchecked',this)">Still need</button>
-            <button class="gf-tab" onclick="filterGrocery('all',this)">All</button>
-            <button class="gf-tab" onclick="filterGrocery('checked',this)">Already have</button>
-          </div>
-        </div>
-        <div id="grocery-list-container"></div>
-      </div>
-
     </main>
   </div><!-- end app-shell-inner -->
 
@@ -856,8 +689,8 @@
       <button class="bnav-item active" id="bnav-dashboard" onclick="showPage('dashboard')"><span class="bnav-icon">🏠</span>Home</button>
       <button class="bnav-item" id="bnav-workouts" onclick="showPage('workouts')"><span class="bnav-icon">💪</span>Workouts</button>
       <button class="bnav-item" id="bnav-schedule" onclick="showPage('schedule')"><span class="bnav-icon">📅</span>Schedule</button>
-      <button class="bnav-item" id="bnav-meals" onclick="showPage('meals')"><span class="bnav-icon">🍽️</span>Meals</button>
-      <button class="bnav-item" id="bnav-grocery" onclick="showPage('grocery')"><span class="bnav-icon">🛒</span>Grocery</button>
+      <button class="bnav-item" id="bnav-weight" onclick="showPage('weight')"><span class="bnav-icon">📊</span>Weight</button>
+      <button class="bnav-item" id="bnav-calories" onclick="showPage('calories')"><span class="bnav-icon">🔥</span>Calories</button>
     </nav>
 
 </div>
@@ -898,40 +731,6 @@
   </div>
 </div>
 
-<!-- SWAP MEAL MODAL -->
-<div class="modal-overlay" id="swap-modal">
-  <div class="modal" style="max-width:560px">
-    <div class="modal-title">Swap meal</div>
-    <div class="text-sm text-muted" style="margin-bottom:16px" id="swap-context"></div>
-    <div class="swap-grid" id="swap-options"></div>
-    <div class="modal-footer">
-      <button class="btn btn-ghost" onclick="closeModal('swap-modal')">Cancel</button>
-    </div>
-  </div>
-</div>
-
-<!-- CUSTOM RECIPE MODAL -->
-<div class="modal-overlay" id="custom-recipe-modal">
-  <div class="modal" style="max-width:520px">
-    <div class="modal-title" id="cr-modal-title">Add a recipe</div>
-    <div class="form-row">
-      <div class="form-group"><label class="form-label">Recipe name</label><input type="text" class="form-input" id="cr-name" placeholder="e.g. Chicken stir fry"></div>
-      <div class="form-group"><label class="form-label">Emoji</label><input type="text" class="form-input" id="cr-emoji" placeholder="🍳" style="font-size:20px;text-align:center"></div>
-    </div>
-    <div class="form-row">
-      <div class="form-group"><label class="form-label">Prep time</label><input type="text" class="form-input" id="cr-prep" placeholder="10 min"></div>
-      <div class="form-group"><label class="form-label">Cook time</label><input type="text" class="form-input" id="cr-cook" placeholder="20 min"></div>
-    </div>
-    <div class="form-group"><label class="form-label">Ingredients (one per line, e.g. "2 chicken breasts")</label><textarea class="form-textarea" id="cr-ingredients" style="min-height:100px" placeholder="2 chicken breasts&#10;1 tbsp olive oil&#10;Salt and pepper"></textarea></div>
-    <div class="form-group"><label class="form-label">Steps (one per line)</label><textarea class="form-textarea" id="cr-steps" style="min-height:120px" placeholder="Season chicken with salt and pepper.&#10;Heat oil in a pan over medium heat.&#10;Cook chicken 6-7 min per side."></textarea></div>
-    <div class="form-group"><label class="form-label">Tip (optional)</label><input type="text" class="form-input" id="cr-tip" placeholder="e.g. Great with leftover rice"></div>
-    <div class="modal-footer">
-      <button class="btn btn-ghost" onclick="closeModal('custom-recipe-modal')">Cancel</button>
-      <button class="btn btn-you" onclick="saveCustomRecipe()">Save recipe</button>
-    </div>
-  </div>
-</div>
-
 <!-- CALORIE LOG MODAL -->
 <div class="modal-overlay" id="cal-modal">
   <div class="modal" style="max-width:500px">
@@ -940,13 +739,6 @@
       <label class="form-label">Who?</label>
       <select class="form-select" id="cal-who"><option value="you">Cole</option><option value="her">Grace</option></select>
     </div>
-    <div class="form-group">
-      <label class="form-label">Quick-add from meal plan</label>
-      <select class="form-select" id="cal-meal-pick" onchange="prefillFromMeal()">
-        <option value="">— Pick a meal —</option>
-      </select>
-    </div>
-    <div style="text-align:center;font-size:12px;color:var(--text3);margin:8px 0">— or enter manually —</div>
     <div class="form-group">
       <label class="form-label">Food name</label>
       <input type="text" class="form-input" id="cal-food-name" placeholder="e.g. Chicken salad">
@@ -1033,64 +825,18 @@
   </div>
 </div>
 
-<!-- RECIPE MODAL -->
-<div class="modal-overlay" id="recipe-modal">
-  <div class="modal recipe-modal">
-    <div class="recipe-header">
-      <div class="recipe-emoji" id="r-emoji">🍳</div>
-      <div style="flex:1">
-        <div class="recipe-title" id="r-title"></div>
-        <div class="recipe-meta-row" id="r-meta"></div>
-      </div>
-    </div>
-    <div class="recipe-section-title">Ingredients</div>
-    <ul class="ingredient-list" id="r-ingredients"></ul>
-    <div class="recipe-section-title">Method</div>
-    <ol class="step-list" id="r-steps"></ol>
-    <div id="r-tip"></div>
-    <div class="modal-footer">
-      <button class="btn btn-ghost" onclick="closeModal('recipe-modal')">Close</button>
-    </div>
-  </div>
-</div>
-
-<!-- MEAL MODAL -->
-<div class="modal-overlay" id="meal-modal">
-  <div class="modal">
-    <div class="modal-title">Add a meal</div>
-    <div class="form-row">
-      <div class="form-group"><label class="form-label">Day</label><select class="form-select" id="m-day"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></div>
-      <div class="form-group"><label class="form-label">Meal</label><select class="form-select" id="m-slot"><option>Breakfast</option><option>Lunch</option><option>Dinner</option><option>Snack</option></select></div>
-    </div>
-    <div class="form-group"><label class="form-label">Meal name</label><input type="text" class="form-input" id="m-name" placeholder="e.g. Sheet pan chicken + veg"></div>
-    <div class="form-row">
-      <div class="form-group"><label class="form-label">Your calories</label><input type="number" class="form-input" id="m-cal-you" placeholder="620"></div>
-      <div class="form-group"><label class="form-label">Her calories</label><input type="number" class="form-input" id="m-cal-her" placeholder="700"></div>
-    </div>
-    <div class="form-group"><label class="form-label">Notes</label><input type="text" class="form-input" id="m-notes" placeholder="e.g. Larger rice for her"></div>
-    <div class="modal-footer">
-      <button class="btn btn-ghost" onclick="closeModal('meal-modal')">Cancel</button>
-      <button class="btn btn-you" onclick="saveMeal()">Save meal</button>
-    </div>
-  </div>
-</div>
-
 <script>
 // ─── STORAGE KEYS ────────────────────────────────────────────────────────────
 const KEYS = {
   workouts: 'fitfamily:workouts',
   weights:  'fitfamily:weights',
-  meals:    'fitfamily:meals',
   feed:     'fitfamily:feed',
-  grocery:  'fitfamily:grocery',
-  recipeMeta: 'fitfamily:recipemeta',
-  customRecipes: 'fitfamily:customrecipes',
   calories: 'fitfamily:calories',
 };
 
 // ─── STATE ───────────────────────────────────────────────────────────────────
 let currentUser = null;
-let data = { workouts: [], weights: { you: [], her: [] }, meals: {}, feed: [], groceryChecked: {}, recipeMeta: {}, customRecipes: [], calEntries: [] };
+let data = { workouts: [], weights: { you: [], her: [] }, feed: [], calEntries: [] };
 
 const YOU_CFG = { start: 195, goal: 172, name: 'Cole', emoji: '🏃' };
 const HER_CFG = { start: 148, goal: 132, name: 'Grace', emoji: '🧘' };
@@ -1122,24 +868,16 @@ async function storageSet(key, val) {
 
 async function loadAllData() {
   setSyncStatus('syncing', 'Loading shared data…');
-  const [workouts, weights, meals, feed, grocery, recipeMeta, customRecipes, calories] = await Promise.all([
+  const [workouts, weights, feed, calories] = await Promise.all([
     storageGet(KEYS.workouts),
     storageGet(KEYS.weights),
-    storageGet(KEYS.meals),
     storageGet(KEYS.feed),
-    storageGet(KEYS.grocery),
-    storageGet(KEYS.recipeMeta),
-    storageGet(KEYS.customRecipes),
     storageGet(KEYS.calories),
   ]);
   data.workouts      = workouts      || [];
   data.weights       = weights       || { you: [], her: [] };
-  data.meals         = meals         || {};
   data.feed          = feed          || [];
-  data.groceryChecked  = grocery       || {};
-  data.recipeMeta      = recipeMeta    || {};
-  data.customRecipes   = customRecipes || [];
-  data.calEntries      = calories      || [];
+  data.calEntries    = calories      || [];
   setSyncStatus('ok', 'Synced');
 }
 
@@ -1151,11 +889,6 @@ async function saveWorkouts() {
 async function saveWeights() {
   setSyncStatus('syncing','Saving…');
   await storageSet(KEYS.weights, data.weights);
-  setSyncStatus('ok','Synced');
-}
-async function saveMeals() {
-  setSyncStatus('syncing','Saving…');
-  await storageSet(KEYS.meals, data.meals);
   setSyncStatus('ok','Synced');
 }
 async function saveFeed() {
@@ -1226,13 +959,13 @@ function showPage(page) {
   document.getElementById('page-' + page).classList.add('active');
   // Sidebar nav
   document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-  const map = {dashboard:0,workouts:1,schedule:2,meals:3,recipes:4,weight:5,calories:6,feed:7,grocery:8};
+  const map = {dashboard:0,workouts:1,schedule:2,weight:3,calories:4,feed:5};
   document.querySelectorAll('.nav-item')[map[page]]?.classList.add('active');
   // Bottom nav (mobile) — hide active tab, show all others
   document.querySelectorAll('.bnav-item').forEach(b => b.classList.remove('bnav-hidden'));
-  const bnavMap = {dashboard:'bnav-dashboard',workouts:'bnav-workouts',schedule:'bnav-schedule',meals:'bnav-meals',grocery:'bnav-grocery'};
+  const bnavMap = {dashboard:'bnav-dashboard',workouts:'bnav-workouts',schedule:'bnav-schedule',weight:'bnav-weight',calories:'bnav-calories'};
   if (bnavMap[page]) document.getElementById(bnavMap[page])?.classList.add('bnav-hidden');
-  const renders = {dashboard:renderDashboard,workouts:()=>renderWorkouts('all'),schedule:renderSchedulePage,meals:renderMeals,recipes:()=>renderRecipesPage('all'),weight:renderWeight,calories:renderCalories,feed:renderFeed,grocery:renderGrocery};
+  const renders = {dashboard:renderDashboard,workouts:()=>renderWorkouts('all'),schedule:renderSchedulePage,weight:renderWeight,calories:renderCalories,feed:renderFeed};
   renders[page]?.();
 }
 
@@ -2128,219 +1861,6 @@ function openWorkoutDetail(planKey, phase) {
   document.getElementById('workout-detail-modal').classList.add('open');
 }
 
-// ─── RECIPES ─────────────────────────────────────────────────────────────────
-const RECIPES = {
-
-  'chicken-thighs-rice': {
-    emoji:'🍗', name:'Chicken thighs + green beans + rice', prepTime:'5 min', cookTime:'25 min', servings:'2',
-    category:'dinner',
-    ingredients:[
-      {amount:'4',item:'bone-in skin-on chicken thighs'},
-      {amount:'2 tbsp',item:'olive oil'},
-      {amount:'2 cloves',item:'garlic, minced'},
-      {amount:'1 tsp',item:'salt'},
-      {amount:'1 tsp',item:'black pepper'},
-      {amount:'1 tsp',item:'paprika'},
-      {amount:'2 cups',item:'green beans, trimmed'},
-      {amount:'1.5 cups',item:'dry white rice'},
-    ],
-    steps:[
-      'Preheat oven to 425°F. Pat chicken thighs dry and rub with olive oil, garlic, salt, pepper, and paprika.',
-      'Place chicken skin-side up on a sheet pan. Roast for 25 minutes until skin is crispy and internal temp reaches 165°F.',
-      'Cook rice per packet instructions.',
-      'In the last 10 minutes, toss green beans in olive oil and salt. Spread on a separate tray or add to the sheet pan around the chicken.',
-      'Serve chicken over rice with green beans on the side. Drizzle any pan juices over everything.',
-    ]
-  },
-
-  'beef-broccoli-stir-fry': {
-    emoji:'🥩', name:'Beef and broccoli stir fry', prepTime:'10 min', cookTime:'15 min', servings:'2',
-    category:'dinner',
-    ingredients:[
-      {amount:'1 lb',item:'ground beef (or thinly sliced flank steak)'},
-      {amount:'1 large head',item:'broccoli, cut into florets'},
-      {amount:'3 cloves',item:'garlic, minced'},
-      {amount:'1 tbsp',item:'fresh ginger, grated'},
-      {amount:'3 tbsp',item:'soy sauce'},
-      {amount:'1 tbsp',item:'oyster sauce'},
-      {amount:'1 tsp',item:'sesame oil'},
-      {amount:'1 tbsp',item:'olive oil'},
-      {amount:'1.5 cups',item:'dry white rice'},
-      {amount:'2',item:'eggs (optional — fried on top)'},
-    ],
-    steps:[
-      'Cook rice per packet instructions.',
-      'Steam or blanch broccoli for 3 minutes until bright green and just tender. Set aside.',
-      'Heat olive oil in a large pan or wok over high heat. Add beef and cook 5–6 minutes until browned. Drain excess fat.',
-      'Add garlic and ginger. Cook 1 minute until fragrant.',
-      'Add broccoli, soy sauce, oyster sauce, and sesame oil. Toss everything together over high heat for 2 minutes.',
-      'Serve over rice. Top with a fried egg if you want the extra protein.',
-    ]
-  },
-
-  'salmon-asparagus-rice': {
-    emoji:'🐟', name:'Salmon + asparagus + rice', prepTime:'5 min', cookTime:'15 min', servings:'2',
-    category:'dinner',
-    ingredients:[
-      {amount:'2',item:'salmon fillets (6 oz each)'},
-      {amount:'2 tbsp',item:'olive oil'},
-      {amount:'1 bunch',item:'asparagus, woody ends trimmed'},
-      {amount:'2 cloves',item:'garlic, minced'},
-      {amount:'1',item:'lemon, halved'},
-      {amount:'Salt and pepper',item:'to taste'},
-      {amount:'1.5 cups',item:'dry white rice'},
-      {amount:'1',item:'avocado, sliced (to serve)'},
-    ],
-    steps:[
-      'Cook rice per packet instructions.',
-      'Pat salmon fillets dry. Season both sides with salt and pepper.',
-      'Heat 1 tbsp olive oil in a pan over medium-high heat. Add salmon skin-side up. Sear 4 minutes, flip, cook another 4 minutes. Remove and rest.',
-      'In the same pan, add remaining olive oil and garlic. Add asparagus and cook 4–5 minutes until tender with some colour.',
-      'Squeeze lemon over salmon and asparagus before serving.',
-      'Serve salmon over rice with asparagus alongside. Sliced avocado on the side.',
-    ]
-  },
-
-  'pork-tenderloin-spinach-rice': {
-    emoji:'🥩', name:'Pork tenderloin + spinach + rice', prepTime:'5 min', cookTime:'20 min', servings:'2',
-    category:'dinner',
-    ingredients:[
-      {amount:'1 lb',item:'pork tenderloin'},
-      {amount:'2 tbsp',item:'olive oil'},
-      {amount:'2 cloves',item:'garlic, minced'},
-      {amount:'1 tsp',item:'salt'},
-      {amount:'1 tsp',item:'black pepper'},
-      {amount:'1 tsp',item:'Italian seasoning'},
-      {amount:'4 cups',item:'fresh spinach'},
-      {amount:'1.5 cups',item:'dry white rice'},
-    ],
-    steps:[
-      'Preheat oven to 400°F. Cook rice per packet instructions.',
-      'Pat pork tenderloin dry. Season all over with salt, pepper, and Italian seasoning.',
-      'Heat 1 tbsp olive oil in an oven-safe pan over high heat. Sear the pork 2 minutes per side until browned all over (about 6 min total).',
-      'Transfer pan to oven and roast 12–15 minutes until internal temp reaches 145°F. Remove and rest 5 minutes before slicing.',
-      'While pork rests, heat remaining olive oil in a pan over medium heat. Add garlic and cook 30 seconds. Add spinach and toss until wilted, about 2 minutes.',
-      'Slice pork and serve over rice with spinach alongside. Drizzle olive oil over everything.',
-    ]
-  },
-
-  'shrimp-zucchini-rice': {
-    emoji:'🍤', name:'Shrimp + zucchini + rice', prepTime:'5 min', cookTime:'15 min', servings:'2',
-    category:'dinner',
-    ingredients:[
-      {amount:'1 lb',item:'shrimp, peeled and deveined'},
-      {amount:'2',item:'zucchini, sliced into half-moons'},
-      {amount:'3 cloves',item:'garlic, minced'},
-      {amount:'2 tbsp',item:'olive oil'},
-      {amount:'1',item:'lemon, juiced'},
-      {amount:'Salt and pepper',item:'to taste'},
-      {amount:'1 tsp',item:'red pepper flakes (optional)'},
-      {amount:'1.5 cups',item:'dry white rice'},
-      {amount:'1',item:'avocado, sliced (to serve)'},
-    ],
-    steps:[
-      'Cook rice per packet instructions.',
-      'Heat 1 tbsp olive oil in a pan over medium-high heat. Add zucchini and cook 5–6 minutes until golden. Season with salt and pepper. Set aside.',
-      'Add remaining olive oil and garlic to the same pan. Cook 30 seconds.',
-      'Add shrimp in a single layer. Cook 2 minutes per side until pink. Squeeze lemon over the top.',
-      'Return zucchini to the pan and toss everything together briefly.',
-      'Serve over rice with sliced avocado on the side.',
-    ]
-  },
-
-  'chicken-avocado-bowl': {
-    emoji:'🍗', name:'Chicken and avocado rice bowl', prepTime:'5 min', cookTime:'15 min', servings:'2',
-    category:'dinner',
-    ingredients:[
-      {amount:'2',item:'chicken breasts, sliced thin'},
-      {amount:'2 tbsp',item:'olive oil'},
-      {amount:'1 tsp',item:'cumin'},
-      {amount:'1 tsp',item:'paprika'},
-      {amount:'1',item:'lime, juiced'},
-      {amount:'Salt and pepper',item:'to taste'},
-      {amount:'1',item:'avocado, sliced'},
-      {amount:'2',item:'eggs'},
-      {amount:'1 cup',item:'cherry tomatoes, halved'},
-      {amount:'1.5 cups',item:'dry white rice'},
-    ],
-    steps:[
-      'Cook rice per packet instructions.',
-      'Season sliced chicken with cumin, paprika, salt, pepper, and lime juice.',
-      'Heat olive oil in a pan over medium-high heat. Cook chicken 3–4 minutes per side until cooked through. Set aside.',
-      'In the same pan, fry eggs to your liking.',
-      'Build the bowl: rice at the base, chicken on top, sliced avocado and cherry tomatoes on the side, fried egg on top.',
-      'Drizzle olive oil over the whole bowl. Squeeze remaining lime over everything.',
-    ]
-  },
-
-  'meal-prep-chicken-bowls': {
-    emoji:'🍱', name:'Meal prep — chicken rice bowls (5 days)', prepTime:'10 min', cookTime:'25 min', servings:'5',
-    category:'lunch',
-    ingredients:[
-      {amount:'2 lbs',item:'chicken breast'},
-      {amount:'2 tbsp',item:'olive oil'},
-      {amount:'1 tsp',item:'garlic powder'},
-      {amount:'1 tsp',item:'salt'},
-      {amount:'1 tsp',item:'black pepper'},
-      {amount:'3 cups',item:'dry white rice'},
-      {amount:'2 bags (10 oz each)',item:'fresh spinach'},
-      {amount:'4 cloves',item:'garlic, minced'},
-      {amount:'3 tbsp',item:'olive oil (for spinach)'},
-      {amount:'5',item:'avocados (one per day, to serve fresh)'},
-    ],
-    steps:[
-      'Preheat oven to 400°F. Place chicken breasts on a baking tray. Drizzle with olive oil and season with garlic powder, salt, and pepper.',
-      'Bake chicken for 22–25 minutes until internal temp reaches 165°F. Rest 5 minutes then slice or shred. Store in a container.',
-      'Cook rice per packet instructions. Store in a separate container.',
-      'Heat olive oil in a large pan over medium heat. Add minced garlic and cook 30 seconds. Add spinach in batches and toss until wilted. Season with salt. Store in a container.',
-      'Each day at lunch: scoop rice, add chicken, add spinach. Reheat 2 minutes. Drizzle olive oil over the top. Slice half an avocado fresh on the side.',
-      'Everything keeps refrigerated for 5 days. Do not pre-slice the avocados — slice fresh each day.',
-    ]
-  },
-
-};
-
-const MEAL_RECIPE_MAP = {
-  'Chicken thighs + green beans + rice': 'chicken-thighs-rice',
-  'Beef and broccoli stir fry': 'beef-broccoli-stir-fry',
-  'Salmon + asparagus + rice': 'salmon-asparagus-rice',
-  'Pork tenderloin + spinach + rice': 'pork-tenderloin-spinach-rice',
-  'Shrimp + zucchini + rice': 'shrimp-zucchini-rice',
-  'Chicken and avocado rice bowl': 'chicken-avocado-bowl',
-  'Meal prep chicken rice bowls': 'meal-prep-chicken-bowls',
-};
-
-const DEFAULT_MEALS = {
-  Monday:[
-    {slot:'Lunch', name:'Meal prep chicken rice bowls', calYou:480, calHer:480, notes:'Reheat + fresh avocado on the side', recipe:'meal-prep-chicken-bowls'},
-    {slot:'Dinner', name:'Chicken thighs + green beans + rice', calYou:550, calHer:550, notes:'', recipe:'chicken-thighs-rice'},
-  ],
-  Tuesday:[
-    {slot:'Lunch', name:'Meal prep chicken rice bowls', calYou:480, calHer:480, notes:'Reheat + fresh avocado on the side', recipe:'meal-prep-chicken-bowls'},
-    {slot:'Dinner', name:'Beef and broccoli stir fry', calYou:600, calHer:600, notes:'Fried egg on top for extra protein', recipe:'beef-broccoli-stir-fry'},
-  ],
-  Wednesday:[
-    {slot:'Lunch', name:'Meal prep chicken rice bowls', calYou:480, calHer:480, notes:'Reheat + fresh avocado on the side', recipe:'meal-prep-chicken-bowls'},
-    {slot:'Dinner', name:'Salmon + asparagus + rice', calYou:520, calHer:520, notes:'', recipe:'salmon-asparagus-rice'},
-  ],
-  Thursday:[
-    {slot:'Lunch', name:'Meal prep chicken rice bowls', calYou:480, calHer:480, notes:'Reheat + fresh avocado on the side', recipe:'meal-prep-chicken-bowls'},
-    {slot:'Dinner', name:'Pork tenderloin + spinach + rice', calYou:580, calHer:580, notes:'', recipe:'pork-tenderloin-spinach-rice'},
-  ],
-  Friday:[
-    {slot:'Lunch', name:'Meal prep chicken rice bowls', calYou:480, calHer:480, notes:'Reheat + fresh avocado on the side', recipe:'meal-prep-chicken-bowls'},
-    {slot:'Dinner', name:'Chicken and avocado rice bowl', calYou:580, calHer:580, notes:'Special recipe', recipe:'chicken-avocado-bowl'},
-  ],
-  Saturday:[
-    {slot:'Lunch', name:'Weekend — your choice', calYou:0, calHer:0, notes:''},
-    {slot:'Dinner', name:'Weekend — your choice', calYou:0, calHer:0, notes:''},
-  ],
-  Sunday:[
-    {slot:'Lunch', name:'Meal prep day — cook for the week', calYou:0, calHer:0, notes:'Prep chicken, rice, and spinach for Mon–Fri'},
-    {slot:'Dinner', name:'Shrimp + zucchini + rice', calYou:520, calHer:520, notes:'', recipe:'shrimp-zucchini-rice'},
-  ],
-};
-
 const CAL_TARGETS = {
   you: { calories: 2000, protein: 160 },
   her: { calories: 1900, protein: 130 },
@@ -2367,260 +1887,6 @@ function shiftCalDate(dir) {
   d.setDate(d.getDate() + dir);
   calViewDate = d.toISOString().split('T')[0];
   renderCalories();
-}
-
-function renderMeals() {
-  const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
-  document.getElementById('meal-plan-list').innerHTML = days.map(day => {
-    const meals = data.meals[day] || DEFAULT_MEALS[day] || [];
-    const totalYou = meals.reduce((s,m)=>s+(m.calYou||0),0);
-    const totalHer = meals.reduce((s,m)=>s+(m.calHer||0),0);
-    return `<div class="meal-day">
-      <div class="meal-day-header">
-        <div class="meal-day-name">${day}</div>
-        <div class="meal-day-actions">
-          <span style="font-size:11px;color:var(--text3)">
-            <span style="color:var(--you)">${totalYou} cal</span> ·
-            <span style="color:var(--her)">${totalHer} cal</span>
-          </span>
-          <button class="meal-action-btn" onclick="clearDay('${day}')" style="font-size:10px">✕ Clear day</button>
-        </div>
-      </div>
-      <div class="meal-row">
-        ${meals.map((m,i) => {
-          const rKey = m.recipe || MEAL_RECIPE_MAP[m.name];
-          const hasRecipe = !!(RECIPES[rKey] || data.customRecipes.find(r=>r.id===rKey));
-          const isFav = !!(data.recipeMeta[m.name||rKey] && data.recipeMeta[m.name||rKey].fav);
-          return `<div class="meal-slot" style="cursor:default;border:1px solid var(--border)">
-            <div class="meal-slot-label">${m.slot}</div>
-            <div style="font-size:13px;font-weight:500;margin-bottom:3px">${m.name}</div>
-            ${m.notes ? `<div class="text-xs text-muted">${m.notes}</div>` : ''}
-            <div class="cal-badges">
-              <span style="font-size:10px;color:var(--you)">You: ${m.calYou} cal</span>
-              <span style="font-size:10px;color:var(--her)">Her: ${m.calHer} cal</span>
-            </div>
-            <div class="meal-slot-actions">
-              ${hasRecipe ? `<button class="meal-action-btn" onclick="openRecipe('${rKey}')">📖 Recipe</button>` : ''}
-              <button class="meal-action-btn" onclick="openSwapModal('${day}',${i})">⇄ Swap</button>
-              <button class="meal-action-btn ${isFav?'fav':''}" onclick="toggleMealFav('${m.name||rKey}','${day}',${i})">${isFav?'♥':'♡'}</button>
-              <button class="meal-action-btn" onclick="clearMeal('${day}',${i})" style="color:var(--text3)" title="Clear this meal">✕</button>
-            </div>
-          </div>`;
-        }).join('')}
-      </div>
-    </div>`;
-  }).join('');
-}
-
-async function clearDay(day) {
-  if (!confirm(`Clear all meals for ${day}?`)) return;
-  data.meals[day] = [];
-  await saveMeals();
-  renderMeals();
-}
-
-async function clearMeal(day, idx) {
-  const meals = data.meals[day] ? [...data.meals[day]] : [...(DEFAULT_MEALS[day] || [])];
-  meals[idx] = { slot: meals[idx].slot, name: 'Going out — no plan', calYou: 0, calHer: 0, notes: '' };
-  data.meals[day] = meals;
-  await saveMeals();
-  renderMeals();
-}
-
-async function toggleMealFav(key, day, idx) {
-  const meals = data.meals[day] || DEFAULT_MEALS[day] || [];
-  const m = meals[idx];
-  const k = key || m.name;
-  if (!data.recipeMeta[k]) data.recipeMeta[k] = {};
-  data.recipeMeta[k].fav = !data.recipeMeta[k].fav;
-  await storageSet(KEYS.recipeMeta, data.recipeMeta, true);
-  renderMeals();
-}
-
-// ─── SWAP MEAL ───────────────────────────────────────────────────────────────
-let swapContext = null;
-
-function openSwapModal(day, idx) {
-  swapContext = { day, idx };
-  const meals = data.meals[day] || DEFAULT_MEALS[day] || [];
-  const current = meals[idx];
-  document.getElementById('swap-context').textContent = `Swapping: ${current.slot} on ${day} — "${current.name}"`;
-
-  // Build swap options from all known meals across DEFAULT_MEALS + custom recipes
-  const options = [];
-  const seen = new Set();
-  Object.values(DEFAULT_MEALS).forEach(dayMeals => {
-    dayMeals.forEach(m => {
-      if (!seen.has(m.name) && m.slot === current.slot) {
-        seen.add(m.name);
-        options.push(m);
-      }
-    });
-  });
-  // Add custom recipes as swap options
-  data.customRecipes.forEach(r => {
-    if (!seen.has(r.name)) {
-      seen.add(r.name);
-      options.push({ name: r.name, slot: current.slot, calYou: r.calYou||0, calHer: r.calHer||0, notes:'', recipe: r.id });
-    }
-  });
-
-  document.getElementById('swap-options').innerHTML = options.length
-    ? options.map(o => `<div class="swap-item" onclick="confirmSwap('${o.name.replace(/'/g,"\\'")}')">
-        <div class="swap-item-name">${o.name}</div>
-        <div class="swap-item-cal">${o.calYou} cal (you) · ${o.calHer} cal (her)</div>
-      </div>`).join('')
-    : `<div class="text-sm text-muted">No other ${current.slot} options available.</div>`;
-
-  document.getElementById('swap-modal').classList.add('open');
-}
-
-async function confirmSwap(mealName) {
-  if (!swapContext) return;
-  const { day, idx } = swapContext;
-  // Get the source day meals (clone from DEFAULT if not customised yet)
-  if (!data.meals[day]) data.meals[day] = JSON.parse(JSON.stringify(DEFAULT_MEALS[day] || []));
-
-  // Find the replacement meal definition
-  let replacement = null;
-  Object.values(DEFAULT_MEALS).forEach(dayMeals => {
-    dayMeals.forEach(m => { if (m.name === mealName) replacement = { ...m }; });
-  });
-  if (!replacement) {
-    const cr = data.customRecipes.find(r => r.name === mealName);
-    if (cr) replacement = { name: cr.name, slot: data.meals[day][idx].slot, calYou: cr.calYou||0, calHer: cr.calHer||0, notes:'', recipe: cr.id };
-  }
-  if (!replacement) return;
-
-  replacement.slot = data.meals[day][idx].slot;
-  data.meals[day][idx] = replacement;
-  await saveMeals();
-  closeModal('swap-modal');
-  renderMeals();
-}
-
-// ─── RECIPES PAGE ────────────────────────────────────────────────────────────
-let recipePageFilter = 'all';
-
-function filterRecipes(f, btn) {
-  recipePageFilter = f;
-  document.querySelectorAll('#page-recipes .gf-tab').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  renderRecipesPage(f);
-}
-
-async function saveRecipeMeta() {
-  await storageSet(KEYS.recipeMeta, data.recipeMeta, true);
-}
-async function saveCustomRecipes() {
-  await storageSet(KEYS.customRecipes, data.customRecipes, true);
-}
-
-function toggleRecipeFav(key) {
-  if (!data.recipeMeta[key]) data.recipeMeta[key] = {};
-  data.recipeMeta[key].fav = !data.recipeMeta[key].fav;
-  saveRecipeMeta();
-  renderRecipesPage(recipePageFilter);
-}
-
-function setRecipeRating(key, stars) {
-  if (!data.recipeMeta[key]) data.recipeMeta[key] = {};
-  data.recipeMeta[key].rating = stars;
-  saveRecipeMeta();
-  renderRecipesPage(recipePageFilter);
-}
-
-function renderRecipesPage(filter) {
-  recipePageFilter = filter;
-  const allBuiltIn = Object.entries(RECIPES).map(([key, r]) => ({ key, ...r, custom: false }));
-  const allCustom  = data.customRecipes.map(r => ({ key: r.id, ...r, custom: true }));
-  let all = [...allBuiltIn, ...allCustom];
-
-  if (filter === 'favourites') all = all.filter(r => data.recipeMeta[r.key]?.fav);
-  if (filter === 'custom') all = all.filter(r => r.custom);
-
-  const grid = document.getElementById('recipe-grid');
-  if (!all.length) {
-    grid.innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="empty-icon">${filter==='favourites'?'♡':'📖'}</div><div class="empty-text">${filter==='favourites'?'No favourites yet — heart a recipe to save it here.':'No custom recipes yet — add your first one!'}</div></div>`;
-    return;
-  }
-
-  grid.innerHTML = all.map(r => {
-    const meta = data.recipeMeta[r.key] || {};
-    const isFav = !!meta.fav;
-    const rating = meta.rating || 0;
-    return `<div class="recipe-card ${isFav?'favourited':''}" >
-      <div class="recipe-card-top">
-        <div class="recipe-card-emoji">${r.emoji||'🍳'}</div>
-        <div>
-          <div class="recipe-card-name">${r.name}</div>
-          <div class="recipe-card-meta">${r.prepTime||''} prep · ${r.cookTime||''} cook</div>
-        </div>
-      </div>
-      <div class="recipe-card-actions">
-        <div class="star-rating">
-          ${[1,2,3,4,5].map(s=>`<span class="star ${rating>=s?'filled':''}" onclick="setRecipeRating('${r.key}',${s})">★</span>`).join('')}
-        </div>
-        <div style="display:flex;gap:6px;align-items:center">
-          ${r.custom ? `<span class="recipe-tag custom">Custom</span>` : ''}
-          <button class="fav-btn" onclick="toggleRecipeFav('${r.key}')" title="${isFav?'Remove favourite':'Add to favourites'}">${isFav?'♥':'♡'}</button>
-          <button class="meal-action-btn" onclick="openRecipe('${r.key}')">View</button>
-        </div>
-      </div>
-    </div>`;
-  }).join('');
-}
-
-// ─── CUSTOM RECIPE ────────────────────────────────────────────────────────────
-function openCustomRecipeModal() {
-  document.getElementById('cr-modal-title').textContent = 'Add a recipe';
-  ['cr-name','cr-emoji','cr-prep','cr-cook','cr-ingredients','cr-steps','cr-tip'].forEach(id=>document.getElementById(id).value='');
-  document.getElementById('cr-emoji').value = '🍳';
-  document.getElementById('custom-recipe-modal').classList.add('open');
-}
-
-async function saveCustomRecipe() {
-  const name = document.getElementById('cr-name').value.trim();
-  if (!name) return;
-  const id = 'custom-' + Date.now();
-  const ingredientLines = document.getElementById('cr-ingredients').value.trim().split('\n').filter(Boolean);
-  const stepLines = document.getElementById('cr-steps').value.trim().split('\n').filter(Boolean);
-
-  const recipe = {
-    id, name,
-    emoji: document.getElementById('cr-emoji').value.trim() || '🍳',
-    prepTime: document.getElementById('cr-prep').value.trim() || '—',
-    cookTime: document.getElementById('cr-cook').value.trim() || '—',
-    servings: '2',
-    ingredients: ingredientLines.map(l => {
-      const parts = l.match(/^([0-9¼½¾×\s\w\/\.]+(?:g|kg|oz|lb|cup|cups|tbsp|tsp|ml|l|clove|cloves|large|medium|small|bunch|can|slice|slices|piece|pieces)?)\s+(.+)/i);
-      return parts ? { amount: parts[1].trim(), item: parts[2].trim() } : { amount: '', item: l };
-    }),
-    steps: stepLines,
-    tip: document.getElementById('cr-tip').value.trim(),
-    custom: true,
-  };
-
-  // Also register in RECIPES so openRecipe() works
-  RECIPES[id] = recipe;
-
-  data.customRecipes.push(recipe);
-  await saveCustomRecipes();
-  closeModal('custom-recipe-modal');
-  renderRecipesPage(recipePageFilter);
-}
-
-function openMealModal(){document.getElementById('meal-modal').classList.add('open');}
-async function saveMeal() {
-  const day = document.getElementById('m-day').value;
-  const meal = {slot:document.getElementById('m-slot').value,name:document.getElementById('m-name').value,calYou:parseInt(document.getElementById('m-cal-you').value)||0,calHer:parseInt(document.getElementById('m-cal-her').value)||0,notes:document.getElementById('m-notes').value};
-  if (!meal.name) return;
-  if (!data.meals[day]) data.meals[day] = [];
-  data.meals[day].push(meal);
-  await saveMeals();
-  closeModal('meal-modal');
-  renderMeals();
-  ['m-name','m-cal-you','m-cal-her','m-notes'].forEach(id=>document.getElementById(id).value='');
 }
 
 // ─── WEIGHT ──────────────────────────────────────────────────────────────────
@@ -2673,30 +1939,6 @@ async function saveWeight() {
 }
 
 // ─── FEED ────────────────────────────────────────────────────────────────────
-function openRecipe(recipeKey) {
-  // Register custom recipes into RECIPES lookup if not already there
-  const custom = data.customRecipes.find(r => r.id === recipeKey);
-  if (custom && !RECIPES[recipeKey]) RECIPES[recipeKey] = custom;
-  const r = RECIPES[recipeKey];
-  if (!r) return;
-  document.getElementById('r-emoji').textContent = r.emoji || '🍳';
-  document.getElementById('r-title').textContent = r.name;
-  document.getElementById('r-meta').innerHTML = `
-    <div class="recipe-meta-item">⏱ Prep <strong>${r.prepTime}</strong></div>
-    <div class="recipe-meta-item">🔥 Cook <strong>${r.cookTime}</strong></div>
-    <div class="recipe-meta-item">👥 Serves <strong>${r.servings}</strong></div>`;
-  document.getElementById('r-ingredients').innerHTML = (r.ingredients||[]).map(i =>
-    `<li><span class="ing-amount">${i.amount}</span><span>${i.item}</span></li>`
-  ).join('');
-  document.getElementById('r-steps').innerHTML = (r.steps||[]).map(s =>
-    `<li><div class="step-num">·</div><span>${s}</span></li>`
-  ).join('');
-  document.getElementById('r-tip').innerHTML = r.tip
-    ? `<div class="prep-tip">💡 ${r.tip}</div>` : '';
-  document.getElementById('recipe-modal').classList.add('open');
-}
-
-// ─── MEALS ───────────────────────────────────────────────────────────────────
 function renderFeedItems(elId, limit) {
   const el = document.getElementById(elId);
   const items = data.feed.slice(0, limit||50);
@@ -2848,32 +2090,7 @@ function openCalModal() {
   document.getElementById('cal-food-name').value = '';
   document.getElementById('cal-food-cals').value = '';
   document.getElementById('cal-food-protein').value = '';
-
-  // Populate quick-add from today's meal plan
-  const sel = document.getElementById('cal-meal-pick');
-  sel.innerHTML = '<option value="">— Pick a meal —</option>';
-  const days = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
-  const dayName = new Date(calViewDate + 'T12:00:00').toLocaleDateString('en-US',{weekday:'long'});
-  const todayMeals = data.meals[dayName] || DEFAULT_MEALS[dayName] || [];
-  todayMeals.forEach(m => {
-    const u = calViewUser;
-    const cals = u === 'you' ? m.calYou : m.calHer;
-    const opt = document.createElement('option');
-    opt.value = JSON.stringify({ name: m.name, cals, meal: m.slot });
-    opt.textContent = `${m.slot}: ${m.name} (${cals} kcal)`;
-    sel.appendChild(opt);
-  });
-
   document.getElementById('cal-modal').classList.add('open');
-}
-
-function prefillFromMeal() {
-  const val = document.getElementById('cal-meal-pick').value;
-  if (!val) return;
-  const m = JSON.parse(val);
-  document.getElementById('cal-food-name').value = m.name;
-  document.getElementById('cal-food-cals').value = m.cals;
-  document.getElementById('cal-meal-type').value = m.meal;
 }
 
 async function saveCalEntry() {
@@ -2892,191 +2109,6 @@ async function saveCalEntry() {
   await saveCalEntries();
   closeModal('cal-modal');
   renderCalories();
-}
-
-// ─── GROCERY LIST ────────────────────────────────────────────────────────────
-const GROCERY_LIST = [
-  {
-    category: 'Protein', icon: '🥩',
-    items: [
-      { id:'g1',  name:'Chicken thighs, bone-in skin-on', qty:'8 (for Mon dinner x2 + extra)', usedIn:'Mon dinner' },
-      { id:'g2',  name:'Chicken breasts', qty:'2 lbs', usedIn:'Meal prep lunch (Sun cook)' },
-      { id:'g3',  name:'Ground beef (90/10)', qty:'1 lb', usedIn:'Tue dinner stir fry' },
-      { id:'g4',  name:'Salmon fillets', qty:'2 × 6oz', usedIn:'Wed dinner' },
-      { id:'g5',  name:'Pork tenderloin', qty:'1 lb', usedIn:'Thu dinner' },
-      { id:'g6',  name:'Shrimp, peeled and deveined', qty:'1 lb', usedIn:'Sun dinner' },
-      { id:'g7',  name:'Chicken breasts (Fri bowl)', qty:'2', usedIn:'Fri dinner' },
-      { id:'g8',  name:'Eggs', qty:'1 dozen', usedIn:'Fri bowl, hardboiled anytime' },
-    ]
-  },
-  {
-    category: 'Vegetables & Greens', icon: '🥦',
-    items: [
-      { id:'g10', name:'Green beans', qty:'1 lb', usedIn:'Mon dinner' },
-      { id:'g11', name:'Broccoli', qty:'1 large head', usedIn:'Tue dinner stir fry' },
-      { id:'g12', name:'Asparagus', qty:'1 bunch', usedIn:'Wed dinner' },
-      { id:'g13', name:'Fresh spinach', qty:'2 × 10oz bags', usedIn:'Thu dinner + meal prep lunch' },
-      { id:'g14', name:'Zucchini', qty:'2 medium', usedIn:'Sun dinner' },
-      { id:'g15', name:'Cherry tomatoes', qty:'1 pint', usedIn:'Fri dinner bowl' },
-      { id:'g16', name:'Garlic', qty:'2 heads', usedIn:'Throughout the week' },
-      { id:'g17', name:'Fresh ginger', qty:'Small knob', usedIn:'Tue stir fry' },
-    ]
-  },
-  {
-    category: 'Fruit', icon: '🥑',
-    items: [
-      { id:'g20', name:'Avocados', qty:'7–8 ripe', usedIn:'Lunch every day + Wed + Fri dinner' },
-      { id:'g21', name:'Limes', qty:'3', usedIn:'Fri dinner bowl' },
-      { id:'g22', name:'Lemons', qty:'3', usedIn:'Wed + Sun dinner' },
-    ]
-  },
-  {
-    category: 'Grains', icon: '🌾',
-    items: [
-      { id:'g30', name:'White rice', qty:'2 kg bag', usedIn:'Every dinner + meal prep lunch' },
-    ]
-  },
-  {
-    category: 'Pantry & Oils', icon: '🫙',
-    items: [
-      { id:'g40', name:'Olive oil', qty:'Large bottle', usedIn:'Everything — cooking all week' },
-      { id:'g41', name:'Soy sauce', qty:'Bottle', usedIn:'Tue stir fry' },
-      { id:'g42', name:'Oyster sauce', qty:'Bottle', usedIn:'Tue stir fry' },
-      { id:'g43', name:'Sesame oil', qty:'Small bottle', usedIn:'Tue stir fry' },
-      { id:'g44', name:'Cumin', qty:'Jar', usedIn:'Fri dinner bowl' },
-      { id:'g45', name:'Paprika', qty:'Jar', usedIn:'Mon + Fri dinners' },
-      { id:'g46', name:'Italian seasoning', qty:'Jar', usedIn:'Thu dinner' },
-      { id:'g47', name:'Garlic powder', qty:'Jar', usedIn:'Meal prep chicken' },
-      { id:'g48', name:'Salt + black pepper', qty:'As needed', usedIn:'Throughout the week' },
-      { id:'g49', name:'Red pepper flakes', qty:'Jar (optional)', usedIn:'Sun shrimp dinner' },
-    ]
-  },
-];
-
-let groceryFilter = 'unchecked';
-
-async function saveGrocery() {
-  await storageSet(KEYS.grocery, data.groceryChecked, true);
-}
-
-function toggleGrocery(id) {
-  data.groceryChecked[id] = !data.groceryChecked[id];
-  saveGrocery();
-  renderGrocery();
-}
-
-async function resetGrocery() {
-  data.groceryChecked = {};
-  await saveGrocery();
-  renderGrocery();
-}
-
-async function checkAllGrocery() {
-  GROCERY_LIST.forEach(cat => cat.items.forEach(item => { data.groceryChecked[item.id] = true; }));
-  await saveGrocery();
-  renderGrocery();
-}
-
-function filterGrocery(f, btn) {
-  groceryFilter = f;
-  document.querySelectorAll('.gf-tab').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  renderGrocery();
-}
-
-function renderGrocery() {
-  const totalItems = GROCERY_LIST.reduce((s, c) => s + c.items.length, 0);
-  const haveCount  = Object.values(data.groceryChecked).filter(Boolean).length;
-  const needCount  = totalItems - haveCount;
-  const pct = totalItems > 0 ? (haveCount / totalItems) * 100 : 0;
-
-  document.getElementById('grocery-prog-label').textContent =
-    needCount > 0 ? `${needCount} of ${totalItems} items still needed` : `All ${totalItems} items accounted for ✓`;
-  document.getElementById('grocery-prog-fill').style.width = pct + '%';
-
-  const container = document.getElementById('grocery-list-container');
-  let html = '';
-
-  GROCERY_LIST.forEach(cat => {
-    let items = cat.items;
-    if (groceryFilter === 'unchecked') items = items.filter(i => !data.groceryChecked[i.id]);
-    if (groceryFilter === 'checked')   items = items.filter(i =>  data.groceryChecked[i.id]);
-    if (!items.length) return;
-
-    const haveInCat = cat.items.filter(i => data.groceryChecked[i.id]).length;
-    const needInCat = cat.items.length - haveInCat;
-    html += `<div class="grocery-category">
-      <div class="grocery-cat-header">
-        <span class="grocery-cat-icon">${cat.icon}</span>
-        <span class="grocery-cat-name">${cat.category}</span>
-        <span class="grocery-cat-count">${needInCat} needed</span>
-      </div>
-      ${items.map(item => {
-        const have = !!data.groceryChecked[item.id];
-        return `<div class="grocery-item ${have ? 'checked' : ''}" onclick="toggleGrocery('${item.id}')">
-          <div class="grocery-check">${have ? '✓' : ''}</div>
-          <div style="flex:1">
-            <div class="grocery-name">${item.name}</div>
-            <div class="grocery-used-in">${item.usedIn}</div>
-          </div>
-          <div class="grocery-qty">${item.qty}</div>
-        </div>`;
-      }).join('')}
-    </div>`;
-  });
-
-  container.innerHTML = html || `<div class="empty"><div class="empty-icon">🛒</div><div class="empty-text">${groceryFilter === 'checked' ? 'Nothing marked as already owned.' : 'Everything is on the shopping list!'}</div></div>`;
-}
-
-// ─── KROGER COPY ─────────────────────────────────────────────────────────────
-function copyForKroger() {
-  const lines = [];
-  lines.push('🛒 FitFamily — Items to Buy');
-  lines.push('─'.repeat(32));
-  lines.push('');
-
-  GROCERY_LIST.forEach(cat => {
-    const needed = cat.items.filter(i => !data.groceryChecked[i.id]);
-    if (!needed.length) return;
-    lines.push(`${cat.icon} ${cat.category.toUpperCase()}`);
-    needed.forEach(item => {
-      lines.push(`  • ${item.name} — ${item.qty}`);
-    });
-    lines.push('');
-  });
-
-  const haveCount  = Object.values(data.groceryChecked).filter(Boolean).length;
-  const total      = GROCERY_LIST.reduce((s,c) => s + c.items.length, 0);
-  const needCount  = total - haveCount;
-  if (haveCount > 0) lines.push(`(${haveCount} items already at home, not included)`);
-
-  if (needCount === 0) {
-    alert('Nothing to copy — you already have everything!');
-    return;
-  }
-
-  const text = lines.join('\n');
-  const showToast = () => {
-    const toast = document.getElementById('copy-toast');
-    const btn   = document.getElementById('copy-kroger-btn');
-    toast.classList.add('show');
-    btn.textContent = '✓ Copied!';
-    setTimeout(() => { toast.classList.remove('show'); btn.textContent = '📋 Copy for Giant'; }, 2800);
-  };
-
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(text).then(showToast).catch(() => fallbackCopy(text, showToast));
-  } else {
-    fallbackCopy(text, showToast);
-  }
-}
-
-function fallbackCopy(text, cb) {
-  const ta = document.createElement('textarea');
-  ta.value = text; ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
-  document.body.appendChild(ta); ta.select();
-  try { document.execCommand('copy'); cb(); } catch(e) {}
-  document.body.removeChild(ta);
 }
 
 // ─── KETTLEBELL PLAN ─────────────────────────────────────────────────────────
