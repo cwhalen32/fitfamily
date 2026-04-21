@@ -849,21 +849,41 @@ const SB_HEADERS = { 'Content-Type': 'application/json', 'apikey': SUPABASE_KEY,
 async function storageGet(key) {
   try {
     const res = await fetch(`${SUPABASE_URL}/rest/v1/fitfamily_store?key=eq.${encodeURIComponent(key)}&select=value`, { headers: SB_HEADERS });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     const rows = await res.json();
-    if (!rows || !rows.length) return null;
-    return JSON.parse(rows[0].value);
-  } catch(e) { return null; }
+    if (Array.isArray(rows) && rows.length) {
+      const val = JSON.parse(rows[0].value);
+      try { localStorage.setItem(key, rows[0].value); } catch(e) {}
+      return val;
+    }
+  } catch(e) {
+    console.warn('storageGet remote failed for', key, e);
+  }
+  // Fallback to localStorage
+  try {
+    const local = localStorage.getItem(key);
+    if (local) return JSON.parse(local);
+  } catch(e) {}
+  return null;
 }
 
 async function storageSet(key, val) {
+  const serialized = JSON.stringify(val);
+  // Always write to localStorage first — guarantees local persistence
+  try { localStorage.setItem(key, serialized); } catch(e) {}
+  // Then try to sync to Supabase
   try {
-    await fetch(`${SUPABASE_URL}/rest/v1/fitfamily_store`, {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/fitfamily_store`, {
       method: 'POST',
       headers: { ...SB_HEADERS, 'Prefer': 'resolution=merge-duplicates' },
-      body: JSON.stringify({ key, value: JSON.stringify(val) })
+      body: JSON.stringify({ key, value: serialized })
     });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     return true;
-  } catch(e) { return false; }
+  } catch(e) {
+    console.warn('storageSet remote failed for', key, e);
+    return false;
+  }
 }
 
 async function loadAllData() {
@@ -883,13 +903,13 @@ async function loadAllData() {
 
 async function saveWorkouts() {
   setSyncStatus('syncing','Saving…');
-  await storageSet(KEYS.workouts, data.workouts);
-  setSyncStatus('ok','Synced');
+  const ok = await storageSet(KEYS.workouts, data.workouts);
+  setSyncStatus(ok?'ok':'error', ok?'Synced':'Saved locally — sync failed');
 }
 async function saveWeights() {
   setSyncStatus('syncing','Saving…');
-  await storageSet(KEYS.weights, data.weights);
-  setSyncStatus('ok','Synced');
+  const ok = await storageSet(KEYS.weights, data.weights);
+  setSyncStatus(ok?'ok':'error', ok?'Synced':'Saved locally — sync failed');
 }
 async function saveFeed() {
   await storageSet(KEYS.feed, data.feed);
@@ -2074,8 +2094,8 @@ function renderCalWeekBar(u) {
 
 async function saveCalEntries() {
   setSyncStatus('syncing','Saving…');
-  await storageSet(KEYS.calories, data.calEntries, true);
-  setSyncStatus('ok','Synced');
+  const ok = await storageSet(KEYS.calories, data.calEntries);
+  setSyncStatus(ok?'ok':'error', ok?'Synced':'Saved locally — sync failed');
 }
 
 async function deleteCalEntry(id) {
