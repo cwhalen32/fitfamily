@@ -6,7 +6,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <!-- v=20260409-1 -->
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>FitFamily — Shared</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -21,10 +21,10 @@
     --radius:14px;--radius-sm:8px;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;font-size:15px;line-height:1.5;}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh;font-size:15px;line-height:1.5;-webkit-text-size-adjust:100%;overflow-x:hidden;}
 
   /* Login screen */
-  .login-screen{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px;}
+  .login-screen{display:flex;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;padding:20px;padding-top:max(20px,env(safe-area-inset-top));padding-bottom:max(20px,env(safe-area-inset-bottom));padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right));}
   .login-card{background:var(--bg2);border:1px solid var(--border2);border-radius:var(--radius);padding:40px;width:100%;max-width:400px;text-align:center;}
   .login-logo{font-family:'DM Serif Display',serif;font-size:36px;margin-bottom:6px;}
   .login-sub{color:var(--text3);font-size:13px;margin-bottom:32px;text-transform:uppercase;letter-spacing:0.08em;}
@@ -47,7 +47,7 @@
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
 
   /* App layout */
-  .app-shell-inner{display:flex;height:100vh;overflow:hidden;}
+  .app-shell-inner{display:flex;height:100vh;height:100dvh;overflow:hidden;}
   .sidebar{width:220px;background:var(--bg2);border-right:1px solid var(--border);display:flex;flex-direction:column;flex-shrink:0;height:100%;overflow-y:auto;}
   .logo{padding:20px 20px 16px;border-bottom:1px solid var(--border);}
   .logo-text{font-family:'DM Serif Display',serif;font-size:20px;}
@@ -419,26 +419,83 @@
     .logo-text,.logo-sub,.nav-item span,.who-bar .switch-btn,.who-bar .who-name,.nav-sync span{display:none;}
     .main{padding:20px;}
     .grid-4{grid-template-columns:1fr 1fr;}
+    .grid-3{grid-template-columns:1fr 1fr;}
     .schedule-grid{grid-template-columns:50px repeat(7,1fr);}
   }
   @media(max-width:600px){
     .sidebar{display:none !important;}
-    .main{margin-left:0 !important;padding:16px;padding-bottom:88px;width:100%;max-width:100%;}
-    .grid-4{grid-template-columns:1fr 1fr;}
-    .grid-2{grid-template-columns:1fr;}
+    .main{
+      margin-left:0 !important;
+      padding:16px;
+      padding-top:max(16px,env(safe-area-inset-top));
+      padding-left:max(16px,env(safe-area-inset-left));
+      padding-right:max(16px,env(safe-area-inset-right));
+      padding-bottom:calc(80px + env(safe-area-inset-bottom));
+      width:100%;
+      max-width:100%;
+    }
+    .grid-4{grid-template-columns:1fr 1fr;gap:10px;}
+    .grid-3{grid-template-columns:1fr;gap:12px;}
+    .grid-2{grid-template-columns:1fr;gap:12px;}
     .app-shell{flex-direction:column;}
     .app-body{flex-direction:column;}
-    .bottom-nav{display:flex !important;position:fixed;bottom:0;left:0;right:0;background:var(--bg2);border-top:1px solid var(--border);z-index:99;padding:6px 0 env(safe-area-inset-bottom,6px);}
-    .bnav-item{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;border:none;background:none;color:var(--text3);font-size:10px;font-family:'DM Sans',sans-serif;cursor:pointer;padding:4px 2px;transition:color 0.12s;}
+    .bottom-nav{
+      display:flex !important;
+      position:fixed;
+      bottom:0;left:0;right:0;
+      background:var(--bg2);
+      border-top:1px solid var(--border);
+      z-index:99;
+      padding:6px env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    }
+    .bnav-item{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;border:none;background:none;color:var(--text3);font-size:10px;font-family:'DM Sans',sans-serif;cursor:pointer;padding:6px 2px;transition:color 0.12s;}
     .bnav-item:hover{color:var(--text);}
     .bnav-item.bnav-hidden{display:none !important;}
     .bnav-icon{font-size:22px;}
+    .page{padding-bottom:8px;}
+    .page-header{margin-bottom:20px;}
     .page-title{font-size:22px;}
-    .sched-week-grid{grid-template-columns:44px 1fr 1fr;}
+    .page-sub{font-size:13px;}
+    .card{padding:16px;}
+    .stat-card{padding:14px 16px;}
+    .stat-value{font-size:26px;}
+    .section{margin-bottom:20px;}
+    .section-title-lg{font-size:18px;}
+    .login-card{padding:28px 20px;}
+    .sched-week-grid{grid-template-columns:44px 1fr 1fr;gap:6px;}
+    .schedule-grid{grid-template-columns:42px repeat(7,minmax(0,1fr));gap:3px;}
+    .schedule-cell{padding:6px 2px;min-height:56px;font-size:10px;}
+    .sc-type,.sc-detail{font-size:9px;line-height:1.2;}
+    .schedule-label{font-size:10px;}
+    .schedule-header{font-size:10px;padding:6px 2px;}
+    .cal-week-bar{gap:3px;}
+    .cal-week-day{padding:8px 2px;}
+    .cal-week-total{font-size:14px;}
+    .cal-week-label{font-size:9px;}
+    .cal-week-target{font-size:9px;}
+    .cal-ring-row{grid-template-columns:1fr;gap:10px;}
+    .cal-ring-card{padding:14px;gap:12px;}
     .tabs{flex-wrap:wrap;}
     .tab-btn{font-size:11px;padding:5px 10px;}
     .form-row{grid-template-columns:1fr;}
-    .modal{margin:12px;max-height:85vh;}
+    .form-input,.form-select,.form-textarea{font-size:16px;}
+    .modal-overlay{padding:12px;padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom));}
+    .modal{padding:20px;margin:0;max-height:calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom));}
+    .modal-title{font-size:20px;margin-bottom:16px;}
+    .modal-footer{flex-wrap:wrap;}
+    .recipe-header{gap:12px;}
+    .recipe-emoji{font-size:32px;width:52px;height:52px;}
+    .recipe-title{font-size:20px;}
+    .wd-header{gap:12px;margin-bottom:16px;}
+    .wd-icon{font-size:26px;width:48px;height:48px;}
+    .wd-title{font-size:20px;}
+    .swap-grid{grid-template-columns:1fr;}
+    .grocery-toolbar{gap:8px;}
+    .grocery-progress{min-width:100%;}
+    .recipe-grid{grid-template-columns:1fr;gap:10px;}
+    .meal-row{gap:6px;}
+    .meal-slot{min-width:calc(50% - 3px);}
+    .copy-toast{bottom:calc(88px + env(safe-area-inset-bottom));font-size:12px;padding:8px 16px;}
   }
 </style>
 </head>
